@@ -1,25 +1,39 @@
 # Damiyen Lane
 
-I build practical systems across software, AI operations, automation, and product development.
+I build practical software, local AI systems, and games. I like making things useful and showing how I tested them.
 
-My projects include a Python utility for meeting notes, a local AI environment with reproducible evaluations, and a mobile accountability prototype. I focus on making workflows useful, checking how they behave, and documenting where they still fall short.
+## Selected work
 
-## Selected Work
+### Meet2Action · Published Python CLI
 
-### [Meet2Action](https://github.com/Dami777-code/meet2action)
+Turn meeting notes into Markdown or JSON action lists. The parser is deterministic, and the public repo includes sample input, output, and tests.
 
-A Python CLI that extracts action items from meeting notes into Markdown or JSON. The public source includes deterministic parsing, validation, package configuration, and automated tests.
+[View source and tests](https://github.com/Dami777-code/meet2action) · [Install from PyPI](https://pypi.org/project/meet2action/)
 
-### [Local AI Operator System](https://github.com/Dami777-code/local-ai-operator-system)
+### Syllabi · Android internal test
 
-A case study of operating Hermes and Ollama on a consumer laptop. Synthetic model probes, retrieval provenance checks, and recorded agent failures show how I evaluate what the system can actually do.
+Offline dictation after a one-time model download. The case study shows what I adapted from openWispr and how I kept dictated text recoverable when the target field couldn't be verified.
 
-### [Forge the Day](https://github.com/Dami777-code/forge-the-day-case-study)
+[Read the case study](portfolio/syllabi.md) · [Web version](https://syllabi-case-study.naruto31100.chatgpt.site/)
 
-A React Native / Expo case study covering durable SQLite state, user confirmation, and an Android recording-lifecycle bug. The app remains an unfinished private prototype; the public material explains the engineering and testing.
+### Forge the Day · Android debugging case study
 
-## Tools / Areas
+The screen said recording had stopped, but Android still showed the mic in use. The write-up shows the focused regression test and what the physical-device check actually proved.
 
-Python · TypeScript · SQLite · React Native / Expo · Hermes / Ollama
+[Read the debugging write-up](https://github.com/Dami777-code/forge-the-day-case-study) · [Go to validation](https://github.com/Dami777-code/forge-the-day-case-study/blob/c356bec9a4d4a8a6fe5a079e4f8cdbd46cbeac8b/docs/engineering-example.md#validation)
 
-CLI tools · local AI evaluation · pytest / Jest · GitHub Actions
+### Local AI Operator System · Supervised experiment
+
+A local Hermes and Ollama setup with small, repeatable checks. The saved synthetic results include failures, not just the outputs that worked.
+
+[Read the case study](https://github.com/Dami777-code/local-ai-operator-system) · [Inspect the saved outputs](https://github.com/Dami777-code/local-ai-operator-system/blob/4907064c97a72fd0876c46ca4765369718f04f88/evaluation/observations.json)
+
+## Play
+
+**The Dead Systems** is a single-player strategy card game about keeping a failing cathedral-machine alive for one night shift. Use a desktop browser with mouse or keyboard.
+
+**[Play The Dead Systems](https://the-dead-systems.naruto31100.chatgpt.site/)** · [Read the game case study](portfolio/the-dead-systems.md)
+
+## Project feedback
+
+For Meet2Action bugs or feature ideas, use [GitHub Issues](https://github.com/Dami777-code/meet2action/issues). Issues are public, so leave out personal details and real meeting transcripts.
