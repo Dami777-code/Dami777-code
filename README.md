@@ -34,6 +34,10 @@ A local Hermes and Ollama setup with small, repeatable checks. The saved synthet
 
 **[Play The Dead Systems](https://the-dead-systems.naruto31100.chatgpt.site/)** · [Read the game case study](portfolio/the-dead-systems.md)
 
+## Contact
+
+For work inquiries, collaborations, or questions about my projects, email [hello.damiyenlane@gmail.com](mailto:hello.damiyenlane@gmail.com).
+
 ## Project feedback
 
 For Meet2Action bugs or feature ideas, use [GitHub Issues](https://github.com/Dami777-code/meet2action/issues). Issues are public, so leave out personal details and real meeting transcripts.
