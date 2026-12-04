@@ -2,6 +2,8 @@
 
 I build practical software, local AI systems, and games. I like making things useful and showing how I tested them.
 
+[Personal website](https://damiyen-lane.naruto31100.chatgpt.site/)
+
 ## Selected work
 
 ### Meet2Action · Published Python CLI
