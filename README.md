@@ -32,7 +32,7 @@ A local Hermes and Ollama setup with small, repeatable checks. The saved synthet
 
 ## Play
 
-**The Dead Systems** is a single-player strategy card game about keeping a failing cathedral-machine alive for one night shift. Use a desktop browser with mouse or keyboard.
+**The Dead Systems** is a single-player strategy card game about keeping a failing cathedral-machine alive for one night shift. The browser demo has sharper visuals and a fullscreen option. Play on desktop with mouse or keyboard.
 
 **[Play The Dead Systems](https://the-dead-systems.naruto31100.chatgpt.site/)** · [Read the game case study](portfolio/the-dead-systems.md)
 
